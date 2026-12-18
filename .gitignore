@@ -19,3 +19,5 @@ chroma_db
 # IDEs
 .vscode/
 .idea/
+create_github_issues.py
+requirements_for_issues.txt
